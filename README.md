@@ -1,5 +1,5 @@
 # es-fine-tuning-paper
-This repo contains the source code for the paper "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning". Evolution strategies (ES) is used to directly optimize billions of parameters of large language models (LLMs).
+This repo contains the source code for the paper "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning" (https://arxiv.org/abs/2509.24372). Evolution strategies (ES) is used to directly optimize billions of parameters of large language models (LLMs).
 
 Note: we are still actively adding more experimental codes into this repo.
 
@@ -44,7 +44,7 @@ accelerate launch \
 
 ## Other Parameters
 
-- `--gpu_ids`: Specify which GPUs to use (CUDA device id)
+- `--gpu_ids`: Specify which GPUs to use (CUDA device id), argument for `accelerate launch`
 - `--model_name`: HuggingFace model to fine-tune
 - `--hf_cache_dir`: Directory for HuggingFace cache
 - `--precision`: Model precision, default to be `bf16`
