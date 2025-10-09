@@ -1,8 +1,7 @@
 # es-fine-tuning-paper
 This repo contains the source code for the paper "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning" (https://arxiv.org/abs/2509.24372). Evolution strategies (ES) is used to directly optimize billions of parameters of large language models (LLMs).
 
-Note: we are still actively adding more experimental codes into this repo.
-
+Note: please go to https://github.com/VsonicV/es-fine-tuning-paper for latest updates.
 ## Setup
 Create a virtual environment with python version >= 3.10 and activate it
 ```bash
